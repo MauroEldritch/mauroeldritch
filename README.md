@@ -226,6 +226,8 @@
 | 44 | Security Weekly | Zhong Stealer | English | https://youtu.be/LA_8ojthiek?si=MCmymXk7UZeSWFlu&t=995 |
 | 45 | Mensaje Guardado | Entrevista | Spanish | https://open.spotify.com/episode/1vXKf4Izn0yd189FVHX8RU?si=d96b8a9bb3904ba2 |
 | 46 | **Bitso Webinars** | La Ciberseguridad en Bitso + Quetzal Team | Spanish | https://www.youtube.com/watch?v=s_ilMuyWiAA |
+| 47 | **Pelado Nerd** | Sobre Lazarus y el Quetzal Team | Spanish | https://www.youtube.com/watch?v=j4Qa-lqXLC8 |
+| 48 | Pasaron Cosas | Sobre Encriptar, Filtrar, Hackear | Spanish | https://www.youtube.com/watch?v=t2KUHYASR0k |
 
 ### Television & Streaming <a name="tv"></a>
 |#| Show | Title | Language | Link |
