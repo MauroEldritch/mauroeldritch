@@ -646,6 +646,7 @@
 | 396 | Diario Clarín | Binance vs TraderTraitor | Spanish | https://www.clarin.com/tecnologia/binance-php-heladeras-hackeadas-ciberataques-influye-ia_0_wGmmuVJ9s9.html |
 | 397 | Diario Clarín | Sobre Encriptar, Filtrar, Hackear | Spanish | https://www.clarin.com/tecnologia/emule-sigue-vivo-historia-comunidad-mantiene-servidores-prendidos_0_T1OR8KgoLd.html |
 | 398 | Letra P | Sobre Criptografía Cuántica y Blockchain | Spanish | https://www.letrap.com.ar/letrae/economia-digital/el-bitcoin-se-desploma-la-advertencia-ataques-ia-eeuu-y-las-big-tech-piden-cautela-n5428743 |
+| 399 | Dark News | Ransomware: Deadlock vs UTN | Spanish | https://www.brodersendarknews.com/p/la-utn-recupero-sistemas-del-rectorado-ransomware |
 
 ### Birmingham Cyber Arms LTD Media Coverage <a name="bca"></a>
 |Link |
